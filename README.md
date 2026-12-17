@@ -4,7 +4,7 @@ An end-to-end **Data Analytics project using Microsoft Excel** to analyze call c
 
 ## 📊 Project Dashboard Preview
 
-![AstroSage Dashboard](images/dashboard.png)
+![AstroSage Dashboard](/dashboard.png)
 *Interactive Excel dashboard featuring KPIs, charts, PivotTables and slicers.*
 
 ## 📌 Project Overview
