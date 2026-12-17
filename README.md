@@ -130,7 +130,7 @@ The correlation coefficient between call duration and customer ratings was **-0.
 
 ## 📽️ Project Presentation
 
-[View / Download AstroSage Project Presentation](astroSage-deep.pptx)
+[View / Download AstroSage Project Presentation](/astroSage-deep.pptx)
 
 ## 🚀 Conclusion
 
